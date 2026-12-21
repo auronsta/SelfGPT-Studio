@@ -506,22 +506,22 @@ function DashboardView({ user, onLogout, onOpenProject, onCreateProject }) {
           </div>
           <div className="flex flex-col sm:flex-row items-center sm:items-center gap-3 w-full md:w-auto md:justify-end">
             <a
-              href="https://github.com/anurag-m1"
+              href="https://github.com/auronsta"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition"
             >
               <Github className="w-4 h-4" />
-              <span className="text-xs">github.com/anurag-m1</span>
+              <span className="text-xs">github.com/auronsta</span>
             </a>
             <a
-              href="https://instagram.com/ca_anuragsingh"
+              href="https://instagram.com/auronsta"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition"
             >
               <Instagram className="w-4 h-4" />
-              <span className="text-xs">instagram.com/ca_anuragsingh</span>
+              <span className="text-xs">instagram.com/auronsta</span>
             </a>
           </div>
         </footer>
